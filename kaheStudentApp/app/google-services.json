@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "616923054863",
+    "firebase_url": "https://mathan-45ba7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mathan-45ba7",
+    "storage_bucket": "mathan-45ba7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616923054863:android:27ae5c2618a33c2738b47a",
+        "android_client_info": {
+          "package_name": "com.example.mathan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "616923054863-drqvsbkioh02hnpi2locgs9ooecbldb4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCoSxQ6-dgr2Jp2yEEVOqrD5i-b5Dd5c4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "616923054863-drqvsbkioh02hnpi2locgs9ooecbldb4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6F7AFE"
+    tools:context=".Studiespage">
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+
+
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+
+
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="10dp"
+
+        app:srcCompat="@drawable/backgroundwhiterectangle" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="344dp"
+        android:layout_height="132dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="147dp"
+        android:layout_marginStart="20dp"
+        android:tint="#6F7AFE"
+
+        android:layout_marginEnd="20dp"
+        app:srcCompat="@drawable/bgbtnimg" />
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="344dp"
+        android:layout_height="132dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="320dp"
+        android:tint="#6F7AFE"
+
+
+        app:srcCompat="@drawable/bgbtnimg" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttoni"
+        style="@android:style/Widget.ActionButton"
+        android:layout_width="339dp"
+        android:layout_height="122dp"
+
+        android:layout_alignParentStart="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="37dp"
+        android:layout_marginTop="325dp"
+        android:layout_marginBottom="5dp"
+        android:textColor="@color/white"
+
+        android:textAlignment="viewStart"
+        android:text="Internship"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonh"
+        style="@android:style/Widget.ActionButton"
+        android:layout_width="339dp"
+        android:layout_height="122dp"
+
+        android:layout_alignParentStart="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="495dp"
+        android:layout_marginBottom="5dp"
+        android:text="Higher Studies"
+
+        android:textAlignment="viewStart"
+        android:textColor="@color/white"
+        android:textSize="27sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="344dp"
+        android:layout_height="132dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="493dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:tint="#6F7AFE"
+
+        app:srcCompat="@drawable/bgbtnimg" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button7"
+        style="@android:style/Widget.ActionButton"
+        android:layout_width="339dp"
+        android:layout_height="122dp"
+        android:layout_alignTop="@+id/imageView10"
+        android:layout_alignBottom="@+id/imageView10"
+        android:layout_alignParentStart="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="37dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:textColor="@color/white"
+
+        android:textAlignment="viewStart"
+        android:text="Project"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        />
+
+
+    <ImageView
+        android:id="@+id/imageView15"
+        android:layout_width="77dp"
+        android:layout_height="74dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="178dp"
+        android:layout_marginEnd="84dp"
+
+
+        app:srcCompat="@drawable/project" />
+
+    <ImageView
+        android:id="@+id/imageView16"
+        android:layout_width="164dp"
+        android:layout_height="85dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginTop="347dp"
+
+
+        android:layout_marginEnd="51dp"
+        app:srcCompat="@drawable/internship" />
+
+    <ImageView
+        android:id="@+id/imageView17"
+        android:layout_width="205dp"
+        android:layout_height="105dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="504dp"
+        android:layout_marginEnd="28dp"
+
+
+        app:srcCompat="@drawable/student" />
+
+</RelativeLayout>

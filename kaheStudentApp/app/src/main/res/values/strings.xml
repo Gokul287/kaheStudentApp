@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Gokul</string>
+    <string name="login">Click here to Login</string>
+    <string name="reg">Registernumber</string>
+    <string name="bdgr">Bloodgroup</string>
+    <string-array name="numbers">
+        <item>Faculty</item>
+        <item>Engineering</item>
+        <item>Arts and Science</item>
+        <item>Pharmacy</item>
+        <item>Architecture</item>
+        <item>Mba</item>
+    </string-array>
+</resources>
